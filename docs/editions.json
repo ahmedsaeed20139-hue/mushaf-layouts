@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updated": "2026-12-06T19:36:53.014Z",
+  "base": "https://ahmedsaeed20139-hue.github.io/mushaf-layouts/",
+  "editions": [
+    {
+      "id": "kfgqpc-v2",
+      "name": "مصحف المدينة V2 — ١٤٢١هـ",
+      "family": "KFGQPC V2",
+      "pages": 604,
+      "lines": 15,
+      "dir": "v2",
+      "desc": "نسخة المدينة بخط مجمع الملك فهد، ٦٠٤ صفحات و١٥ سطرًا، مع خطوط QCF الأصلية لكل صفحة.",
+      "pagesBytes": 715175,
+      "pagesSha256": "3dc70093c0f5c5615eb9eef593f1546e78b64624dea56a8fa677bd2cff900129",
+      "fontsBytes": 97748500,
+      "fontCount": 604,
+      "size": 98463675,
+      "pagesUrl": "v2/pages.json",
+      "fontsUrl": "v2/fonts/"
+    },
+    {
+      "id": "kfgqpc-v4",
+      "name": "مصحف المدينة V4 — ١٤٤١هـ",
+      "family": "KFGQPC V4",
+      "pages": 604,
+      "lines": 15,
+      "dir": "v4",
+      "desc": "طبعة ١٤٤١هـ بخطوط QCF4، ٦٠٤ صفحات و١٥ سطرًا، مع تلوين التجويد الأصلي.",
+      "pagesBytes": 715173,
+      "pagesSha256": "dde20bcfac0a4de3eb3104e239c460cc935d237981c5de2bcbc20914b0f642b8",
+      "fontsBytes": 50877544,
+      "fontCount": 604,
+      "size": 51592717,
+      "pagesUrl": "v4/pages.json",
+      "fontsUrl": "v4/fonts/"
+    }
+  ]
+}
